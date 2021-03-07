@@ -16,6 +16,6 @@ Guilherme - Sou um jovem paulista de 20 anos, apaixonado pela tecnologia e por t
 
 Heitor - Tenho 21 anos, moro no Brasil, São Paulo, gosto de jogar qualquer tipo de jogo e sou uma pessoa amigável e entretanto não consigo interagir muito bem com o pessoal. Tento dar meu máximo para conseguir finalizar oque é me comprometido. Sou universitário e estou cursando Ciência da Computação. Essas são algumas informações para me conhecer um pouco melhor, obrigado.
 
-Somos uma agência especializada em manutenção de equipamentos refrigeradores e derivados. O cliente vai nos contatar telefone, e nós enviamos um dos nossos técnicos para realizar a manutenção.
+Somos uma agência especializada em manutenção de equipamentos refrigeradores e derivados. O cliente vai nos contatar por telefone, e nós enviamos um dos nossos técnicos para realizar a manutenção.
 
 
