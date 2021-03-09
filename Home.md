@@ -22,9 +22,9 @@ Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serv
 
 Atores do negócio:
 
--Cliente: -faz login -realiza pagamento -pega bicicleta -devolve bicicleta
+-Cliente: - Faz contato com a empresa
 
--Sistema: -Controle de orçamentos
+-Sistema: - Controle de orçamentos
 
 -Manutenção: - Realiza o serviço contratado
 
