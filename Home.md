@@ -20,3 +20,11 @@ Somos uma agência especializada em manutenção de equipamentos refrigeradores 
 
 Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serviço e atendimento de nossa equipe!
 
+Atores do negócio:
+
+-Cliente: -faz login -realiza pagamento -pega bicicleta -devolve bicicleta
+
+-Sistema: -Controle de orçamentos
+
+-Manutenção: - Realiza o serviço contratado
+
