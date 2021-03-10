@@ -43,6 +43,8 @@ Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serv
 * Direciona o cliente para pagina de cadastro caso não tenha uma conta
 * Validação de dados do usuario
 * Aprovação de pagamento
+* Envia pedido confirmado para o cliente
+* Envia pedido para o entregador
 
 
 
