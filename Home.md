@@ -7,6 +7,8 @@ Somos uma loja virtual focada em venda de Computadores e periféricos, Mais prec
 
 Nossa maior visão é a **transparência** com o cliente, garantido o melhor serviço e atendimento de nossa equipe!
 
+# Fluxograma
+
 ## Atores do negócio:
 
 * Usuário
@@ -38,4 +40,4 @@ Nossa maior visão é a **transparência** com o cliente, garantido o melhor ser
 * Entrega produto do usuario
 
 
-
+...
