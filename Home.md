@@ -18,17 +18,17 @@ Heitor - Tenho 21 anos, moro no Brasil, São Paulo, gosto de jogar qualquer tipo
 
 # Air Store - O ínicio
 
-Somos uma agência especializada em manutenção de equipamentos eletrônicos e derivados. O cliente poderá entrar em contanto conosco ao ir diretamente para a Air Repair seguindo assim os procedimentos necessário para a manutenção, a manutenção será realizada por um técnico após os procedimentos de registro de informações do cliente.
+Somos uma virtual focada em venda de hardwares e periféricos gamer. 
 
 Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serviço e atendimento de nossa equipe!
 
 ## Atores do negócio:
 
--Cliente: - Faz contato com a empresa
+-Usuário: - Faz contato com a loja
 
 -Sistema: - Controle de orçamentos
 
--Manutenção: - Realiza o serviço contratado
+-Entregador: - Realiza o serviço contratado
 
 ## Lista das Atividades de Negócio
 Cliente: O cliente irá fazer contato com a empresa 
