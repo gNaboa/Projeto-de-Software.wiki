@@ -1,4 +1,4 @@
-# Air Store - A loja das futuras gerações
+# Air Store - O projeto da futura geração
 
 *Para a realização do projeto da disciplina de Projeto de Software, o grupo cotou pelo tema 1, na qual Alguém compra 'Coisas' de Outro Alguém mediante a pagamento e responsabilização de entrega destas 'Coisas'. Para a aplicação do projeto, teríamos uma plataforma virtual na qual permitiria quer certos produtos de interesse do usuário fosse anunciados seguido por uma opção do usuário comprar os mesmos ao final.
 
