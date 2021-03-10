@@ -28,7 +28,7 @@ Nossa maior visão é a **transparência** com o cliente, garantido o melhor ser
 ### Sistema
 * Verifica se o usuario está cadastrado
 * Direciona o cliente para pagina de cadastro caso não tenha uma conta
-* Validação de dados do usuario
+* Registro dos dados do usuario
 * Aprovação de pagamento
 * Envia pedido confirmado para o cliente
 * Solicita entregador
