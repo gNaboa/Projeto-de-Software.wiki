@@ -1,6 +1,5 @@
 # Air Repair
 
-Tema 3
 
 ##  Grupo:
 
