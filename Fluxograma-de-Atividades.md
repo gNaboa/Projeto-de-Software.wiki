@@ -1,4 +1,4 @@
-# Fluxograma de Atividades
+# Fluxo da Atividade de Negócios
 
 ## Atores do negócio:
 
