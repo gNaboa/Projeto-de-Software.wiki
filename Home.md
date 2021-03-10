@@ -24,11 +24,11 @@ Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serv
 
 ## Atores do negócio:
 
--Usuário: - Faz contato com a loja
+* Usuário
 
--Sistema: - Controle de orçamentos
+* Sistema
 
--Entregador: - Realiza o serviço contratado
+* Entregador
 
 ## Lista das Atividades de Negócio
 ### Usuario
