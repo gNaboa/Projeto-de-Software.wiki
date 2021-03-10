@@ -1,4 +1,4 @@
-# Air Repair
+# Air Store
 
 
 ##  Grupo:
@@ -16,7 +16,7 @@ Guilherme - Sou um jovem paulista de 20 anos, apaixonado pela tecnologia e por t
 
 Heitor - Tenho 21 anos, moro no Brasil, São Paulo, gosto de jogar qualquer tipo de jogo e sou uma pessoa amigável e entretanto interação não é o meu ponto forte. Tento dar meu máximo para conseguir finalizar oque é me comprometido. Sou universitário e estou cursando Ciência da Computação. Essas são algumas informações para me conhecer um pouco melhor, obrigado.
 
-# Air Repair - O ínicio
+# Air Store - O ínicio
 
 Somos uma agência especializada em manutenção de equipamentos eletrônicos e derivados. O cliente poderá entrar em contanto conosco ao ir diretamente para a Air Repair seguindo assim os procedimentos necessário para a manutenção, a manutenção será realizada por um técnico após os procedimentos de registro de informações do cliente.
 
