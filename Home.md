@@ -20,7 +20,7 @@ Heitor - Tenho 21 anos, moro no Brasil, São Paulo, gosto de jogar qualquer tipo
 
 Somos uma loja virtual focada em venda de hardwares e periféricos gamer. 
 
-Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serviço e atendimento de nossa equipe!
+Nossa maior visão é a **transparência** com o cliente, garantido o melhor serviço e atendimento de nossa equipe!
 
 ## Atores do negócio:
 
