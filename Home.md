@@ -33,6 +33,7 @@ Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serv
 ## Lista das Atividades de Negócio
 ### Usuario
 * Cria uma conta em nossa loja
+* Confirma email
 * Insere os dados(Nome,Cpf,CEP)
 * Selecionar um ou mais produtos para o carrinho
 * Escolher a forma de pagamento
