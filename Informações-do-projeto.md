@@ -11,15 +11,13 @@ TIA: 31876961
 
 
 
-
-
 NOME: Heitor Ce Sun Lin 
 
 EMAIL: heitor.cesunlin@hotmail.com 
 
 TIA: 31930451  
 
-
+-------------------------------------
 
 Sobre a equipe:
 
