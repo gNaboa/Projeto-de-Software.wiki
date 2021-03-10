@@ -44,6 +44,7 @@ Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serv
 * Validação de dados do usuario
 * Aprovação de pagamento
 * Envia pedido confirmado para o cliente
+* Solicita entregador
 * Envia pedido para o entregador
 
 
