@@ -21,7 +21,7 @@ Nossa maior visão é a **transparência** com o cliente, garantido o melhor ser
 ### Usuario
 * Cria uma conta em nossa loja
 * Confirma email
-* Insere os dados(Nome,Cpf,CEP)
+* Insere os dados(Nome,CPF,CEP)
 * Selecionar um ou mais produtos para o carrinho
 * Escolher a forma de pagamento
 
