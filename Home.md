@@ -18,7 +18,7 @@ Heitor - Tenho 21 anos, moro no Brasil, São Paulo, gosto de jogar qualquer tipo
 
 # Air Repair - O ínicio
 
-Somos uma agência especializada em manutenção de equipamentos refrigeradores e derivados. O cliente vai nos contatar por telefone, e nós enviamos um dos nossos técnicos para realizar a manutenção.
+Somos uma agência especializada em manutenção de equipamentos eletrônicos e derivados. O cliente poderá entrar em contanto conosco ao ir diretamente para a Air Repair seguindo assim os procedimentos necessário para a manutenção,A manutenção será realizada por um técnico após os procedimentos de registro de informações do cliente.
 
 Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serviço e atendimento de nossa equipe!
 
