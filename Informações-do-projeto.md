@@ -3,11 +3,10 @@
 ##  Grupo:
 
 
-*31876961 Guilherme Naboa- guilhermenaboa31@gmail.com
+* NOME Guilherme Naboa - EMAIL:guilhermenaboa31@gmail.com - TIA: 31876961
 
-* NOME: Heitor Ce Sun Lin
-TIA: 31930451  
-EMAIL: heitor.cesunlin@hotmail.com
+* NOME: Heitor Ce Sun Lin - EMAIL: heitor.cesunlin@hotmail.com - TIA: 31930451  
+
 
 
 Sobre a equipe:
