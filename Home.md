@@ -46,6 +46,11 @@ Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serv
 * Envia pedido confirmado para o cliente
 * Solicita entregador
 * Envia pedido para o entregador
+### Entregador
+* Retira produto do estoque
+* Embala produto
+* Confirma dados do usuario
+* Entrega produto do usuario
 
 
 
