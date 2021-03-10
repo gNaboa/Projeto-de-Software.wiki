@@ -28,3 +28,14 @@ Atores do negócio:
 
 -Manutenção: - Realiza o serviço contratado
 
+Lista das Atividades de Negócio
+Cliente: O cliente irá fazer contato com a empresa 
+
+Cadastro das lojas: Recebimento das informações necessárias para a criação da página de uma loja e a constatação da veracidade delas para o ingresso na plataforma. É de responsabilidade total do lojista e avaliado pelo Administrador.
+
+Gerenciamento da operação de compra: Processo da transação monetária e do transporte (garantia da entrega do produto ou reembolso, feita pela loja), incluindo o tratamento das informações sigilosas envolvidas. A requisição é feita pelo usuário e a operação é feita pelo Comércio Amigo em cooperação com a Loja.
+
+Sistema de classificação de lojas: Tratamento dos dados de feedback enviados pelos usuários, sendo que avaliações boas favorecem a média da nota da loja (que resulta em um rank) e as ruins desfavorecem tal métrica. Tudo isso é processado automaticamente pelo sistema.
+
+Verificação de Denúncias e Segurança das Transações: As denúncias de golpe e críticas ruins dos usuários são tratadas e analisadas pelo pessoal do Comércio Amigo encarregado. A central de reclamação então fecha o perfil de lojas comprovadamente mal-intencionadas.
+
