@@ -18,7 +18,7 @@ Heitor - Tenho 21 anos, moro no Brasil, São Paulo, gosto de jogar qualquer tipo
 
 # Air Store - O ínicio
 
-Somos uma virtual focada em venda de hardwares e periféricos gamer. 
+Somos uma loja virtual focada em venda de hardwares e periféricos gamer. 
 
 Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serviço e atendimento de nossa equipe!
 
@@ -31,7 +31,10 @@ Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serv
 -Entregador: - Realiza o serviço contratado
 
 ## Lista das Atividades de Negócio
-Cliente: O cliente irá fazer contato com a empresa 
-
+### Usuario
+* Cria uma conta em nossa loja
+* Insere os dados(Nome,Cpf,CEP)
+* Selecionar um ou mais produtos para o carrinho
+* Escolher a forma de pagamento
 
 
