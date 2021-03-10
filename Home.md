@@ -39,6 +39,10 @@ Nossa maior visão é a **tranparência** com o cliente, garantido o melhor serv
 * Escolher a forma de pagamento
 
 ### Sistema
+* Verifica se o usuario está cadastrado
+* Direciona o cliente para pagina de cadastro caso não tenha uma conta
+* Validação de dados do usuario
+* Aprovação de pagamento
 
 
 
