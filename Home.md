@@ -3,7 +3,7 @@
 
 # Air Store - Sobre a Loja
 
-Somos uma loja virtual focada em venda de hardwares e periféricos gamer. 
+Somos uma loja virtual focada em venda de Computadores e periféricos, Mais precisamente oferecer a melhor qualidade cobiçada pelos entusiastas da tecnologia . 
 
 Nossa maior visão é a **transparência** com o cliente, garantido o melhor serviço e atendimento de nossa equipe!
 
