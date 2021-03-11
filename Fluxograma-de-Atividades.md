@@ -21,7 +21,7 @@ https://www.flickr.com/photos/192447397@N03/51027008907/in/dateposted-public/
 ## Loja Virtual
 ### Fluxo de eventos
 * Registra novo usuario
-* Registro dos dados do usuario
+* Registra produtos no carrinho
 * Aprovação de pagamento
 * Envia pedido de pagamento para o cliente
 * Recebe pagamento
