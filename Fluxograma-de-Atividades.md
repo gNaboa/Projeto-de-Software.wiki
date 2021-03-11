@@ -30,7 +30,7 @@
 ### Fluxo de eventos
 * Recebe uma solicitação do sistema
 * Retira produto do estoque
-* Embala produto
+* Verifica dados do pedio
 * Confirma dados do usuario
 * Entrega produto do usuario
 
