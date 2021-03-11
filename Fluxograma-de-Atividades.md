@@ -2,6 +2,7 @@
 
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/PSoftware%20(3).png)
 
+
 ## Atores do negócio:
 
 * Usuário
