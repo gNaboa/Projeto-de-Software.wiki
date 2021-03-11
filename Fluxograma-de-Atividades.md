@@ -4,7 +4,7 @@
 
 * Usuário
 
-* Sistema
+* Loja Virtual
 
 * Entregador
 
@@ -17,7 +17,7 @@
 * Selecionar um ou mais produtos para o carrinho
 * Escolher a forma de pagamento
 
-## Sistema
+## Loja Virtual
 ### Fluxo de eventos
 * Verifica se o usuario está cadastrado
 * Direciona o cliente para pagina de cadastro caso não tenha uma conta
