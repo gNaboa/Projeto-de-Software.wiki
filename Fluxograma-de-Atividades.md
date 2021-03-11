@@ -29,7 +29,7 @@ https://www.flickr.com/photos/192447397@N03/51027008907/in/dateposted-public/
 * Confirma entrega
 ## Entregador
 ### Fluxo de eventos
-* Recebe uma solicitação do sistema
+* Recebe uma solicitação de pedido de entrega
 * Retira produto do estoque
 * Confirma dados do pedido
 * Entrega produto do usuario
