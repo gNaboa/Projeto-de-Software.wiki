@@ -20,13 +20,13 @@ https://www.flickr.com/photos/192447397@N03/51027008907/in/dateposted-public/
 
 ## Loja Virtual
 ### Fluxo de eventos
-* Verifica se o usuario está cadastrado
-* Direciona o cliente para pagina de cadastro caso não tenha uma conta
+* Registra novo usuario
 * Registro dos dados do usuario
 * Aprovação de pagamento
-* Envia pedido confirmado para o cliente
-* Solicita entregador
+* Envia pedido de pagamento para o cliente
+* Recebe pagamento
 * Envia pedido para o entregador
+* Confirma entrega
 ## Entregador
 ### Fluxo de eventos
 * Recebe uma solicitação do sistema
