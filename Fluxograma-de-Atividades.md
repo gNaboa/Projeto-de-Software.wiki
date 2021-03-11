@@ -25,6 +25,7 @@
 * Solicita entregador
 * Envia pedido para o entregador
 ### Entregador
+* Recebe uma solicitação do sistema
 * Retira produto do estoque
 * Embala produto
 * Confirma dados do usuario
