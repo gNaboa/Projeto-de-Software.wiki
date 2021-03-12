@@ -12,11 +12,13 @@
 ## Lista das Atividades de Negócio
 ## Usuario
 ### Fluxo de eventos
-* Cria uma conta em nossa loja
-* Confirma email
-* Insere os dados(Nome,CPF,CEP)
+* Acessa o site
+* Cria conta
+* Busca produtos
 * Selecionar um ou mais produtos para o carrinho
 * Escolher a forma de pagamento
+* Efetua pagamento
+* Recebe produto
 
 ## Loja Virtual
 ### Fluxo de eventos
