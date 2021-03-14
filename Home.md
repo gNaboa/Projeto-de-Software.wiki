@@ -30,7 +30,7 @@ Heitor - Tenho 21 anos, moro no Brasil, São Paulo, gosto de jogar qualquer tipo
 
 *Os usuários que geralmente usarão a plataforma para a compra dos produtos, poderá tanto ser pessoas que tenham interesse na área de games e tecnologia, ou pessoas à procura de apenas um conjunto de periféricos para seus afazeres.
 
-*O projeto tem de base lojas virtuais de informática como Terabyte,Pichau.
+*O projeto tem de base lojas virtuais de informática(Estrutura da plataforma virtual) como Terabyte,Pichau.
 
 # Air Store - Sobre a Loja
 
