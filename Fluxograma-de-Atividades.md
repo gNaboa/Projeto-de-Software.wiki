@@ -1,13 +1,6 @@
 # Fluxo da Atividade de Negócios
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/PSoftware%20(4).png)
 
-## Atores do negócio:
-
-* Usuário
-
-* Loja Virtual
-
-* Entregador
 
 ## Lista das Atividades de Negócio
 ## Usuario
