@@ -12,7 +12,7 @@
 
 * Entregador
 
-Atividades Macro:
+## Atividades Macro:
 
 * Usuario: Seleciona o produto e realiza pagamento.
 * Loja: Exibe produtos e envia pedido do usuario para o entregador.
