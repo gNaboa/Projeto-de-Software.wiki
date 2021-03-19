@@ -19,3 +19,4 @@
 * Entregador: Recolhe pedido do estoque e leva até o usuario
 
 ## Dicionário de Dados:
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/diciionario.png)
