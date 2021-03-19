@@ -17,3 +17,5 @@
 * Usuario: Seleciona o produto e realiza pagamento.
 * Loja: Exibe produtos e envia pedido do usuario para o entregador.
 * Entregador: Recolhe pedido do estoque e leva até o usuario
+
+## Dicionário de Dados:
