@@ -5,7 +5,7 @@ https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 
 ## Casos de uso realizar uma compra - Visão do Usuário
 
-
+![](https://github.com/gNaboa/Projeto-de-Software/blob/acbd7a42170189e6759f57d2c4c4c96d141c5bfd/visao%20dousu%C3%A1rio-Caso%20de%20uso%20realizar%20uma%20compra.png)
 
 
 ## Diagrama de Casos de Uso
