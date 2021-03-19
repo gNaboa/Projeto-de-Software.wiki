@@ -1,1 +1,1 @@
-## Modelo de Negócio - Compra de Produto
+## Modelo de Negócio - Processo de compra
