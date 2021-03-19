@@ -13,4 +13,4 @@ https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/b6291cab19ad2ee2bfb2cdb10d12d73425f5eaa3/Casos%20de%20Uso-Realizar%20uma%20compra.png)
 
 ## Fluxo Principal
-![](https://github.com/gNaboa/Projeto-de-Software/blob/e1943996073cdbf7dd11aaab9b664bf4d1d1cd17/Relizar%20uma%20compra%20-%20Fluxo%20principal.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/16cd598ba944d8cd73f22687bf63c35b4c4a78f3/Relizar%20uma%20Compra%20-%20Fluxo%20Principal.png)
