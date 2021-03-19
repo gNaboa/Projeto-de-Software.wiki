@@ -4,7 +4,7 @@
 https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 
 ## Visão do Usuário - Protótipo
-#layout do site > carrinho 
+# layout do site > carrinho 
 
 ## Casos de uso realizar uma compra - Visão do Usuário
 
