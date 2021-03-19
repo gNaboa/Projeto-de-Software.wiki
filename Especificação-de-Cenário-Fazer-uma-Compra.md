@@ -7,6 +7,8 @@ https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/920f0a15a298343c2d66da0322b7640b8e9e2b00/Casos%20de%20uso%20-%20Vis%C3%A3o%20do%20usu%C3%A1rio%20Realizar%20compra.png)
 
+## Visão do Usuário - Protótipo
+#layout do site > carrinho 
 
 ## Diagrama de Casos de Uso
 
@@ -17,3 +19,5 @@ https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 
 ## Fluxo Alternativo
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/1741a3aff209a26d2a7046a758b3614bd9425bed/Realizar%20uma%20compraFluxo%20alternativvos.png)
+
+
