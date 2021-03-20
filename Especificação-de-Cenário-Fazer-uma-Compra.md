@@ -1,5 +1,8 @@
 # Modelo de Negócio - Processo de compra
 
+### Feito por:
+Heitor Ce Sun Lin        31930451
+
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/Modelo%20de%20caso%20de%20negocio%20realizar%20uma%20compra.png?raw=true)
 https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 
@@ -25,3 +28,4 @@ https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/1741a3aff209a26d2a7046a758b3614bd9425bed/Realizar%20uma%20compraFluxo%20alternativvos.png)
 
 
+Feito por: Heitor Ce Sun Lin   
