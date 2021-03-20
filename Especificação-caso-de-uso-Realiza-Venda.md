@@ -1,1 +1,1 @@
-[https://github.com/gNaboa/Projeto-de-Software/blob/main/Regras%20de%20neg%C3%B3cio2.pdf](https://github.com/gNaboa/Projeto-de-Software/blob/main/Regras%20de%20neg%C3%B3cio2.pdf)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/Regras%20de%20neg%C3%B3cio2.pdf)
