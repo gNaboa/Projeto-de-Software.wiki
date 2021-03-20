@@ -1,2 +1,1 @@
-![](https://github.com/gNaboa/Projeto-de-Software/blob/main/EspecificacaoLoja.png)
-![](https://github.com/gNaboa/Projeto-de-Software/blob/main/EspecificacaoLoja2.png)
+![](https://raw.githubusercontent.com/gNaboa/Projeto-de-Software/main/EspecificacaoLoja.png)
