@@ -1,1 +1,3 @@
-![](https://raw.githubusercontent.com/gNaboa/Projeto-de-Software/main/EspecificacaoLoja.png)
+# Especificação do cenário de Uso- Loja
+
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/EspecificacaoLoja1.png)
