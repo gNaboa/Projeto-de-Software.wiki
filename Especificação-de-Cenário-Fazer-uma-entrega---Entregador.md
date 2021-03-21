@@ -12,3 +12,6 @@ Heitor Ce Sun Lin - 31930451
 
 # Fluxo principal - Realizar uma entrega
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/d671f76051c91a4763d1ac1a989515b733e8951f/Fluxo%20principal%20-%20Realizar%20entrega.png)
+
+# Fluxo alternativo - Realizar uma entrega
+Fluxo alternativo passo 4: Entregador retira produto do estoque
