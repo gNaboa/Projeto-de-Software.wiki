@@ -15,4 +15,4 @@ Heitor Ce Sun Lin - 31930451
 
 # Fluxo alternativo - Realizar uma entrega
 Fluxo alternativo passo 4: Entregador retira produto do estoque
-![](https://github.com/gNaboa/Projeto-de-Software/blob/a29f969bf93d5a0a2524399ef0c7b2e8044cc77e/Fluxo%20alternativos-%20Realizar%20uma%20entrega.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/c950a31c1b48bb74c4e55bd1e5ea0d4ab341776f/Fluxo%20alternativo-%20Realizar%20uma%20Entrega.png)
