@@ -7,3 +7,4 @@ Heitor Ce Sun Lin - 31930451
 # Casos de uso - Entregador
 
 # Especificação de uso - Entregador
+![](https://github.com/gNaboa/Projeto-de-Software/blob/aaaeca92c8a3c2489b5def46377cc739f43682b5/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio%20de%20uso%20-%20Entregador.png)
