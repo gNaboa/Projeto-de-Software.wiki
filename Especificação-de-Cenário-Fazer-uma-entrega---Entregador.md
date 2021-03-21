@@ -8,4 +8,4 @@ Heitor Ce Sun Lin - 31930451
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/aaaeca92c8a3c2489b5def46377cc739f43682b5/Casos%20de%20uso%20-%20Realizar%20entrega.png)
 
 # Especificação de uso - Entregador
-![](https://github.com/gNaboa/Projeto-de-Software/blob/aaaeca92c8a3c2489b5def46377cc739f43682b5/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio%20de%20uso%20-%20Entregador.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/0e1bd748f93076437fbb68c071e54609b0755300/Especifica%C3%A7%C3%A3o%20do%20cen%C3%A1rio%20de%20uso%20-%20Realizar%20uma%20entrega.png)
