@@ -1,8 +1,10 @@
 # Dicionário do Diagrama de Classe de Domínio
 
-## Classe: Usuário
 
 
 
 
 # Diagrama de Classe de Domínio
+
+
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/Main.jpg)
