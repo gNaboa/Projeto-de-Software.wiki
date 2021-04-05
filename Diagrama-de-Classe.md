@@ -1,4 +1,4 @@
-# Dicionário do Diagrama de Classe de Domínio
+# Dicionário de Dados
 
 
 
