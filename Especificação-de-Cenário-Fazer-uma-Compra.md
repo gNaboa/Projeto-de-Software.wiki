@@ -10,7 +10,7 @@ https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 
 # Casos de uso realizar uma compra - Visão do Usuário
 
-# Visão do Usuário - Protótipo
+# Visão do Usuário - Layout
 ### layout do site > carrinho 
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/59381747c5810812c3e49b1273134da3831914e2/Layout%20air%20store%20-%20carrinho.png)
 ### layout do site > Confirmar compra
