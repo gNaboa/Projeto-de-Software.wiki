@@ -16,5 +16,4 @@
 ## Pagamento
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaPagamento.png)
 
-# Protótipo - Geral
-https://www.figma.com/file/J9mIzBLlVywxRHF3ddBxMZ/Untitled?node-id=0%3A1
+
