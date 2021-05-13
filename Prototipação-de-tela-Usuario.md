@@ -1,1 +1,5 @@
 ...![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaHome.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaCadastro.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaLogin.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaCarrinho.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaPagamento.png)
