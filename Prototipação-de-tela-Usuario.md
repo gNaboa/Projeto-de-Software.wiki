@@ -4,12 +4,11 @@
 ## Home
 ...![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaHome.png)
 
-## Cadastro/Login
+## Cadastro
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaCadastro.png)
 
-
+## Login
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaLogin.png)
-- Usuário faz o Cadastro/Login
 
 ## Carrinho
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaCarrinho.png)
