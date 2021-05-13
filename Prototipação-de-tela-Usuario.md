@@ -6,9 +6,9 @@
 
 ## Cadastro 
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaCadastro.png)
-- Usuário cria uma conta/faz o login 
-## Login
+
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaLogin.png)
+- Usuário cria uma conta/faz o login 
 
 ## Carrinho
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaCarrinho.png)
