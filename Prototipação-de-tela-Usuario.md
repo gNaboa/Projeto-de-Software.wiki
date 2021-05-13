@@ -4,7 +4,7 @@
 ## Home
 ...![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaHome.png)
 
-## Cadastro
+## Cadastro - Usuário cria uma conta/faz o login
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaCadastro.png)
 
 ## Login
