@@ -1,3 +1,5 @@
+###Casos de uso
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/UseCaseDiagram1.png)
 
 ## Home
 ...![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaHome.png)
