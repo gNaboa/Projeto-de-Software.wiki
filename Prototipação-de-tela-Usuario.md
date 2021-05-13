@@ -4,7 +4,7 @@
 ## Home
 ...![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaHome.png)
 
-## Cadastro 
+## Cadastro/Login
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaCadastro.png)
 
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaLogin.png)
