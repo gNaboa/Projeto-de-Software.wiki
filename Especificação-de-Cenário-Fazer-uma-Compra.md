@@ -19,7 +19,7 @@ https://www.flickr.com/photos/192447397@N03/51053186146/in/dateposted-public/
 
 # Diagrama de Casos de Uso
 
-![](https://github.com/gNaboa/Projeto-de-Software/blob/bd3db6296c2f5b8c0bbb20072833bb6aed8e0a04/Casos%20de%20Uso%20-%20Realizar%20uma%20compra.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/2481552a26c3df45a399310e444193875d982c4c/Casos%20de%20Uso%20-Realizar%20uma%20compra.png)
 
 # Fluxo Principal
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/16cd598ba944d8cd73f22687bf63c35b4c4a78f3/Relizar%20uma%20Compra%20-%20Fluxo%20Principal.png)
