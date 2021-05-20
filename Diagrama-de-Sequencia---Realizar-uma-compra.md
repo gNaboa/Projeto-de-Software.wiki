@@ -11,3 +11,12 @@
 8. Sistema retorna tela com pagamento efetuado e valida o pedido
 
 ## Diagrama de Sequencia inicial
+
+
+
+
+
+
+
+
+Feito por: Heitor Ce Sun Lin
