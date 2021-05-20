@@ -1,5 +1,5 @@
 ### Caso de Uso : Realizar uma compra
-![](https://github.com/gNaboa/Projeto-de-Software/blob/2481552a26c3df45a399310e444193875d982c4c/Casos%20de%20Uso%20-Realizar%20uma%20compra.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/687a312e76e536592b0d822f778561ec0d5ac2de/Casos%20deUso%20-Realizar%20uma%20compra.png)
 
 1. Usuário Realiza login no site
 2. Sistema retorna o login do usuário
