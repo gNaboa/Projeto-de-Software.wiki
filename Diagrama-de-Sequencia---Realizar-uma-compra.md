@@ -12,7 +12,7 @@
 
 ## Diagrama de Sequencia inicial
 
-
+![](https://github.com/gNaboa/Projeto-de-Software/blob/3f7d7a3c73fdfd0a10d6dbb98cc486679845008b/Diagrama%20Seq%20inicial%20-%20Realizar%20uma%20compra.png)
 
 
 
