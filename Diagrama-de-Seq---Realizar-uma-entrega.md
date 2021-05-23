@@ -1,3 +1,6 @@
+##Caso de Uso - Realizar uma entrega
+![](https://github.com/gNaboa/Projeto-de-Software/blob/a1b3384148512f8c2bc1fd59ed4dc52d85d55912/Casos%20de%20uso%20-%20Realizar%20Entrega.png)
+
 1. Entregador confirma dados do pedido
 2. Sistema atualiza status do pedido para "em andamento"
 3. Entregador confirma a entrega do pedido
