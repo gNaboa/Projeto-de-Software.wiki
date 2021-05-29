@@ -23,3 +23,6 @@
 ## Diagrama de classe - Realizar uma compra
 
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/24f3914ab59ced813aaeb555961d54736c13465e/Diagrama%20de%20classe%20-%20Realizar%20uma%20compra.png)
+
+### Feito por:
+Heitor Ce Sun Lin  -  31930451
