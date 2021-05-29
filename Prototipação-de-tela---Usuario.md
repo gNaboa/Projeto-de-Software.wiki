@@ -16,4 +16,7 @@
 ## Pagamento
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/telaPagamento.png)
 
+### Feito por:
+Heitor Ce Sun Lin  -  31930451
+
 
