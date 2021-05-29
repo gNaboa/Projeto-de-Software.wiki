@@ -20,4 +20,6 @@
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/bd9e2feae07ea6ece1c4510c94125b8ba0daeef4/Diagrama%20Seq%20-%20Realizar%20uma%20compra.png)
 
 
+## Diagrama de classe - Realizar uma compra
 
+![](https://github.com/gNaboa/Projeto-de-Software/blob/24f3914ab59ced813aaeb555961d54736c13465e/Diagrama%20de%20classe%20-%20Realizar%20uma%20compra.png)
