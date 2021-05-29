@@ -8,3 +8,6 @@
 
 ## Diagrama de Sequência incial
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/e0c78d4978f8e6bd9bd47c9788e3ff688993c6f3/Diagram%20de%20SeqIni%20-%20Realizar%20uma%20entrega.png)
+
+### Feito por:
+Heitor Ce Sun Lin  -  31930451
