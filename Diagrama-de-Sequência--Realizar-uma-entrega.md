@@ -9,5 +9,8 @@
 ## Diagrama de Sequência incial
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/6aac88f3a4b5d78ab1b4116495fb9aeddcacd0b8/Realiza%20uma%20entrega-Diag%20de%20seq%20ini.png)
 
+## Diagram de Sequencia conjunto
+![](https://github.com/gNaboa/Projeto-de-Software/blob/ea1a0d79678514a23d480215616093bc993c671e/Diagrama%20Seq%20-%20Realizar%20entrega.png)
+
 ### Feito por:
 Heitor Ce Sun Lin  -  31930451
