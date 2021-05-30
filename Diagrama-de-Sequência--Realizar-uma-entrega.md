@@ -7,7 +7,7 @@
 4. Sistema atualiza status do pedido de acordo com a conclusão da entrega
 
 ## Diagrama de Sequência incial
-![](https://github.com/gNaboa/Projeto-de-Software/blob/e0c78d4978f8e6bd9bd47c9788e3ff688993c6f3/Diagram%20de%20SeqIni%20-%20Realizar%20uma%20entrega.png)
+![](https://github.com/gNaboa/Projeto-de-Software/blob/6aac88f3a4b5d78ab1b4116495fb9aeddcacd0b8/Realiza%20uma%20entrega-Diag%20de%20seq%20ini.png)
 
 ### Feito por:
 Heitor Ce Sun Lin  -  31930451
