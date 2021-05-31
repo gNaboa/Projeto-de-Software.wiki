@@ -4,3 +4,6 @@
 
 ## Diagrama Completo
 ![](https://github.com/gNaboa/Projeto-de-Software/blob/main/SequenceDiagramComplete1.png)
+
+## Diagrama de Classe
+![](https://github.com/gNaboa/Projeto-de-Software/blob/main/ClassDiagramFinale.png)
